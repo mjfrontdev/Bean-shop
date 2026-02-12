@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply font-vazir antialiased;
+  }
+  body {
+    @apply bg-cream-50 text-primary-900 dark:bg-primary-950 dark:text-cream-100;
+  }
+}
+
+/* RTL scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: theme('colors.primary.600') theme('colors.primary.100');
+}
+
+.dark * {
+  scrollbar-color: theme('colors.primary.500') theme('colors.primary.900');
+}
+
+/* Smooth focus for accessibility */
+*:focus-visible {
+  @apply outline-2 outline-offset-2 outline-primary-500;
+}
